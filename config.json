@@ -1,0 +1,35 @@
+{
+  "keywords": [
+    "developer",
+    "engineer",
+    "analyst"
+  ],
+  "sites": [
+    "remoteok"
+  ],
+  "email": {
+    "from": "your-email@example.com",
+    "to": "your-email@example.com",
+    "password": "your-email-app-password",
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587
+  },
+  "telegram": {
+    "bot_token": "YOUR_TELEGRAM_BOT_TOKEN",
+    "chat_id": "YOUR_TELEGRAM_CHAT_ID"
+  },
+  "discord": {
+    "webhook_url": "YOUR_DISCORD_WEBHOOK_URL"
+  },
+  "filters": {
+    "remote_only": false,
+    "job_type": [
+      "full-time",
+      "part-time"
+    ]
+  },
+  "schedule": {
+    "enabled": false,
+    "interval_min": 60
+  }
+}
